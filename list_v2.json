@@ -3616,7 +3616,12 @@
       },
       "artists": {
         "3263942": {
-          "name": "Marion Band$"
+          "name": "Marion Band$",
+          "counts": {
+            "tracks": 0,
+            "directAlbums": 0,
+            "alsoTracks": 0
+          }
         },
         "5330511": {
           "__fckCensor": {
