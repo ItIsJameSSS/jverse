@@ -104,7 +104,14 @@ jverse/
 
 ## 🙏 Благодарности
 
+- **[F_ckCensor](https://github.com/S4YN3X/F_ckCensor)** от **S4YN3X** — вдохновение и идея подмены треков и альбомов в Яндекс Музыке.
+- **[FkCensorData](https://github.com/Hazzz895/FkCensorData)** от **Hazzz895** — исходная база замен.
 - **LSPatch** — за движок патчинга.
+
+## 📄 Лицензия
+
+Проект распространяется под лицензией MIT (см. [LICENSE](LICENSE)), как и исходный
+[F_ckCensor](https://github.com/S4YN3X/F_ckCensor) © 2026 S4YN3X.
 
 ---
 
