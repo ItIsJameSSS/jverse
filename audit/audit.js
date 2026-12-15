@@ -75,12 +75,20 @@ async function pool(items, limit, worker) {
   });
   const trackFails = trackResults.filter(x => !x.ok);
 
+  // coverUri может содержать шаблон %% (размер), который патчер подставляет на лету.
+  // Формат — WxH (например "200x200").
+  function resolveCover(u) {
+    if (u.includes('%%')) {
+      u = u.split('%%').join('200x200');
+    }
+    return u;
+  }
   const covers = [];
   for (const [albumId, a] of Object.entries(s.albums)) {
     if (a && a.coverUri) {
       let u = String(a.coverUri);
       if (!/^https?:\/\//.test(u)) u = 'https://' + u;
-      covers.push({ albumId, url: u });
+      covers.push({ albumId, url: resolveCover(u) });
     }
   }
   const coverResults = await pool(covers, 8, async (c) => ({ ...c, ...(await head(c.url)) }));
