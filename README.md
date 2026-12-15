@@ -1,1 +1,99 @@
-# fkcensor-mine
+<p align="center">
+  <img src="assets/logo.png" width="128" alt="JVerse logo">
+</p>
+
+<h1 align="center">JVerse</h1>
+
+<p align="center">
+  <b>Своя база замен треков для Яндекс Музыки</b><br>
+  Собственный список, обложки, тексты песен и аудио — полностью независимо от оригинального проекта.
+</p>
+
+<p align="center">
+  <img alt="tracks" src="https://img.shields.io/badge/%D1%82%D1%80%D0%B5%D0%BA%D0%BE%D0%B2-3309-7c3aed?style=for-the-badge">
+  <img alt="storage" src="https://img.shields.io/badge/%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89-23-5b21b6?style=for-the-badge">
+  <img alt="covers" src="https://img.shields.io/badge/%D0%BE%D0%B1%D0%BB%D0%BE%D0%B6%D0%B5%D0%BA-32-8b5cf6?style=for-the-badge">
+  <img alt="lyrics" src="https://img.shields.io/badge/%D1%82%D0%B5%D0%BA%D1%81%D1%82%D0%BE%D0%B2-1472-a78bfa?style=for-the-badge">
+</p>
+
+---
+
+## 📖 Что это
+
+**JVerse** — независимая база замен для приложения-патчера Яндекс Музыки. Она возвращает
+оригинальные версии треков, которые в стриминге заменены на «цензурные» или укороченные.
+
+Здесь лежит **основной список** (`list_v2.json`), **обложки** и **тексты песен**. Сами аудиофайлы
+разложены по 23 репозиториям-хранилищам — так удобнее обходить лимит размера репозитория GitHub.
+
+> Всё работает под аккаунтом **ItIsJameSSS** и не зависит от `fcensor-data`.
+
+## ⚙️ Как это работает
+
+1. Приложение **JVerse** загружает [`list_v2.json`](list_v2.json) — список треков, альбомов,
+   артистов и ссылок.
+2. Когда Яндекс Музыка отдаёт подменённый трек, патчер находит его ID в списке.
+3. Если для трека есть замена, звук подменяется ссылкой на файл из хранилища
+   `raw.githubusercontent.com/ItIsJameSSS/jverse-NN/...`.
+4. Обложки и тексты подтягиваются из папок `covers/` и `lyrics/`.
+
+## 📂 Структура
+
+```text
+jverse/
+├── list_v2.json   # основной список: треки, альбомы, артисты и ссылки
+├── covers/        # обложки альбомов
+├── lyrics/        # тексты песен
+├── tracks/        # несколько треков (основная масса — в хранилищах)
+└── assets/        # логотип и прочие ассеты
+```
+
+## 💾 Хранилища треков
+
+Каждая часть — отдельный репозиторий с mp3-файлами (имя файла = ID трека).
+
+| # | Хранилище | Треков | # | Хранилище | Треков |
+|:-:|-----------|-------:|:-:|-----------|-------:|
+| 01 | [jverse-01](https://github.com/ItIsJameSSS/jverse-01) | 134 | 13 | [jverse-13](https://github.com/ItIsJameSSS/jverse-13) | 152 |
+| 02 | [jverse-02](https://github.com/ItIsJameSSS/jverse-02) | 156 | 14 | [jverse-14](https://github.com/ItIsJameSSS/jverse-14) | 142 |
+| 03 | [jverse-03](https://github.com/ItIsJameSSS/jverse-03) | 151 | 15 | [jverse-15](https://github.com/ItIsJameSSS/jverse-15) | 157 |
+| 04 | [jverse-04](https://github.com/ItIsJameSSS/jverse-04) | 157 | 16 | [jverse-16](https://github.com/ItIsJameSSS/jverse-16) | 94 |
+| 05 | [jverse-05](https://github.com/ItIsJameSSS/jverse-05) | 160 | 17 | [jverse-17](https://github.com/ItIsJameSSS/jverse-17) | 144 |
+| 06 | [jverse-06](https://github.com/ItIsJameSSS/jverse-06) | 151 | 18 | [jverse-18](https://github.com/ItIsJameSSS/jverse-18) | 161 |
+| 07 | [jverse-07](https://github.com/ItIsJameSSS/jverse-07) | 152 | 19 | [jverse-19](https://github.com/ItIsJameSSS/jverse-19) | 155 |
+| 08 | [jverse-08](https://github.com/ItIsJameSSS/jverse-08) | 138 | 20 | [jverse-20](https://github.com/ItIsJameSSS/jverse-20) | 133 |
+| 09 | [jverse-09](https://github.com/ItIsJameSSS/jverse-09) | 149 | 21 | [jverse-21](https://github.com/ItIsJameSSS/jverse-21) | 135 |
+| 10 | [jverse-10](https://github.com/ItIsJameSSS/jverse-10) | 138 | 22 | [jverse-22](https://github.com/ItIsJameSSS/jverse-22) | 205 |
+| 11 | [jverse-11](https://github.com/ItIsJameSSS/jverse-11) | 177 | 23 | [jverse-23](https://github.com/ItIsJameSSS/jverse-23) | 16 |
+| 12 | [jverse-12](https://github.com/ItIsJameSSS/jverse-12) | 152 | | **Итого** | **3309** |
+
+## 📱 Приложение
+
+Патчер **JVerse** (`app.jverse.android`) встраивает модуль `app.jverse.module` в Яндекс Музыку
+через LSPatch:
+
+1. Установите патчер.
+2. Нажмите **«Обработать»** и подтвердите установку.
+3. Откройте Яндекс Музыку — замены работают внутри неё, патчер можно закрыть.
+
+## 🧩 Технические детали
+
+- Формат ссылок в `list_v2.json`: `raw.githubusercontent.com/ItIsJameSSS/jverse-NN/refs/heads/main/tracks/<id>`
+- Аудиофайлы без расширения, имя = числовой ID трека.
+- Обложки: `covers/<albumId>.<png|jpg>`, тексты: `lyrics/<trackId>`.
+- Синтетические ID: `600000001000000`…`600000002000000` (треки), `2000000xxx` (альбомы).
+
+## ⚠️ Дисклеймер
+
+Права на музыку и обложки принадлежат их правообладателям. Репозиторий — личное зеркало
+данных для работы приложения и не претендует на авторство контента. Используйте на свой страх
+и риск; проект не связан с Яндексом.
+
+## 🙏 Благодарности
+
+- Оригинальный проект **F_ckCensor** и его автору — за идею и базовую структуру данных.
+- **LSPatch** — за движок патчинга.
+
+---
+
+<p align="center"><i>JVerse · личная независимая база замен</i></p>
