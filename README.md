@@ -15,6 +15,7 @@
   <img alt="covers" src="https://img.shields.io/badge/%D0%BE%D0%B1%D0%BB%D0%BE%D0%B6%D0%B5%D0%BA-32-8b5cf6?style=for-the-badge">
   <img alt="lyrics" src="https://img.shields.io/badge/%D1%82%D0%B5%D0%BA%D1%81%D1%82%D0%BE%D0%B2-1472-a78bfa?style=for-the-badge">
   <img alt="release" src="https://img.shields.io/badge/version-1.0.0-22c55e?style=for-the-badge">
+  <img alt="audit" src="https://img.shields.io/github/actions/workflow/status/ItIsJameSSS/jverse/audit.yml?label=%D0%B0%D1%83%D0%B4%D0%B8%D1%82&style=for-the-badge">
 </p>
 
 <p align="center">

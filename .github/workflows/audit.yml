@@ -1,0 +1,33 @@
+name: audit-base
+
+on:
+  schedule:
+    - cron: '17 3 * * *'   # ежедневно в 03:17 UTC
+  workflow_dispatch: {}     # ручной запуск
+  push:
+    paths:
+      - 'list_v2.json'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run audit
+        run: node audit/audit.js
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-report
+          path: audit/report.json
+          retention-days: 7
