@@ -24,6 +24,9 @@
   <a href="https://itisjamesss.github.io/jverse-site/">
     <img alt="Сайт" src="https://img.shields.io/badge/%F0%9F%8C%90_%D0%A1%D0%B0%D0%B9%D1%82-jverse--site-5b21b6?style=for-the-badge">
   </a>
+  <a href="INSTALL.md">
+    <img alt="Инструкция" src="https://img.shields.io/badge/%F0%9F%93%96_%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-8b5cf6?style=for-the-badge">
+  </a>
 </p>
 
 ---
