@@ -10,10 +10,20 @@
 </p>
 
 <p align="center">
-  <img alt="tracks" src="https://img.shields.io/badge/%D1%82%D1%80%D0%B5%D0%BA%D0%BE%D0%B2-3309-7c3aed?style=for-the-badge">
+  <img alt="tracks" src="https://img.shields.io/badge/%D1%82%D1%80%D0%B5%D0%BA%D0%BE%D0%B2-3307-7c3aed?style=for-the-badge">
   <img alt="storage" src="https://img.shields.io/badge/%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89-23-5b21b6?style=for-the-badge">
   <img alt="covers" src="https://img.shields.io/badge/%D0%BE%D0%B1%D0%BB%D0%BE%D0%B6%D0%B5%D0%BA-32-8b5cf6?style=for-the-badge">
   <img alt="lyrics" src="https://img.shields.io/badge/%D1%82%D0%B5%D0%BA%D1%81%D1%82%D0%BE%D0%B2-1472-a78bfa?style=for-the-badge">
+  <img alt="release" src="https://img.shields.io/badge/version-1.0.0-22c55e?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ItIsJameSSS/jverse/releases/latest">
+    <img alt="Скачать APK" src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_JVerse_1.0.0-7c3aed?style=for-the-badge">
+  </a>
+  <a href="https://itisjamesss.github.io/jverse-site/">
+    <img alt="Сайт" src="https://img.shields.io/badge/%F0%9F%8C%90_%D0%A1%D0%B0%D0%B9%D1%82-jverse--site-5b21b6?style=for-the-badge">
+  </a>
 </p>
 
 ---
@@ -66,6 +76,9 @@ jverse/
 | 10 | [jverse-10](https://github.com/ItIsJameSSS/jverse-10) | 138 | 22 | [jverse-22](https://github.com/ItIsJameSSS/jverse-22) | 205 |
 | 11 | [jverse-11](https://github.com/ItIsJameSSS/jverse-11) | 177 | 23 | [jverse-23](https://github.com/ItIsJameSSS/jverse-23) | 16 |
 | 12 | [jverse-12](https://github.com/ItIsJameSSS/jverse-12) | 152 | | **Итого** | **3309** |
+
+<sub>В таблице — количество файлов в хранилищах. В самом списке `list_v2.json` — 3307 треков;
+пара файлов лежит в хранилищах «про запас», они не используются приложением.</sub>
 
 ## 📱 Приложение
 
