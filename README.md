@@ -92,11 +92,6 @@ jverse/
 2. Нажмите **«Обработать»** и подтвердите установку.
 3. Откройте Яндекс Музыку — замены работают внутри неё, патчер можно закрыть.
 
-<p align="center">
-  <img src="assets/screenshot-main.png" width="280" alt="Главный экран JVerse">
-  <img src="assets/screenshot-about.png" width="280" alt="О приложении JVerse">
-</p>
-
 ## 🧩 Технические детали
 
 - Формат ссылок в `list_v2.json`: `raw.githubusercontent.com/ItIsJameSSS/jverse-NN/refs/heads/main/tracks/<id>`
