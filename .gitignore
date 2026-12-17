@@ -1,0 +1,6 @@
+# Артефакты аудита (генерируются GitHub Actions и локально)
+audit/report.json
+
+# Временные файлы
+*.log
+list_v2.json.bak

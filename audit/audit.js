@@ -13,7 +13,7 @@ function idOf(x) {
   return typeof x === 'object' && x !== null ? x.id : x;
 }
 
-async function head(url, tries = 3) {
+async function head(url, tries = 4) {
   for (let t = 0; t < tries; t++) {
     try {
       const ctrl = new AbortController();
@@ -22,11 +22,16 @@ async function head(url, tries = 3) {
       clearTimeout(timer);
       if (r.status === 200) return { ok: true, status: 200 };
       if (r.status === 404) return { ok: false, status: 404 };
+      // GitHub rate-limit (429) и прочие серверные сбои — переждать и повторить.
+      if (r.status === 429 || r.status >= 500) {
+        await new Promise(r => setTimeout(r, 2500 * (t + 1)));
+        continue;
+      }
       if (t === tries - 1) return { ok: false, status: r.status };
     } catch (e) {
       if (t === tries - 1) return { ok: false, status: 'ERR:' + (e.code || e.name || 'fetch') };
     }
-    await new Promise(r => setTimeout(r, 400 * (t + 1)));
+    await new Promise(r => setTimeout(r, 800 * (t + 1)));
   }
   return { ok: false, status: 'unknown' };
 }
@@ -69,7 +74,7 @@ async function pool(items, limit, worker) {
   }
   console.log('tracks declared:', totalDeclared, 'unique:', seen.size, 'dupes:', dupes.length);
 
-  const trackResults = await pool(tracks, 24, async (t) => {
+  const trackResults = await pool(tracks, 6, async (t) => {
     const r = await head(t.url);
     return { ...t, ...r };
   });
@@ -91,7 +96,7 @@ async function pool(items, limit, worker) {
       covers.push({ albumId, url: resolveCover(u) });
     }
   }
-  const coverResults = await pool(covers, 8, async (c) => ({ ...c, ...(await head(c.url)) }));
+  const coverResults = await pool(covers, 4, async (c) => ({ ...c, ...(await head(c.url)) }));
   const coverFails = coverResults.filter(x => !x.ok);
 
   const lyrics = [];
@@ -103,8 +108,20 @@ async function pool(items, limit, worker) {
       lyrics.push({ trackId, url: u });
     }
   }
-  const lyricResults = await pool(lyrics, 12, async (l) => ({ ...l, ...(await head(l.url)) }));
+  const lyricResults = await pool(lyrics, 4, async (l) => ({ ...l, ...(await head(l.url)) }));
   const lyricFails = lyricResults.filter(x => !x.ok);
+
+  // Обложки отдельных треков (track.coverUri) — треки без альбома.
+  const trackCovers = [];
+  for (const [trackId, t] of Object.entries(s.tracks)) {
+    if (t && t.coverUri) {
+      let u = resolveCover(String(t.coverUri));
+      if (!/^https?:\/\//.test(u)) u = 'https://' + u;
+      trackCovers.push({ trackId, url: u });
+    }
+  }
+  const trackCoverResults = await pool(trackCovers, 4, async (c) => ({ ...c, ...(await head(c.url)) }));
+  const trackCoverFails = trackCoverResults.filter(x => !x.ok);
 
   const report = {
     finishedAt: new Date().toISOString(),
@@ -129,17 +146,24 @@ async function pool(items, limit, worker) {
       ok: lyrics.length - lyricFails.length,
       failed: lyricFails.length,
       failures: lyricFails.slice(0, 100)
+    },
+    trackCovers: {
+      checked: trackCovers.length,
+      ok: trackCovers.length - trackCoverFails.length,
+      failed: trackCoverFails.length,
+      failures: trackCoverFails.slice(0, 100)
     }
   };
 
   fs.mkdirSync('audit', { recursive: true });
   fs.writeFileSync('audit/report.json', JSON.stringify(report, null, 2), 'utf8');
 
-  const failed = trackFails.length + coverFails.length + lyricFails.length;
+  const failed = trackFails.length + coverFails.length + lyricFails.length + trackCoverFails.length;
   console.log('DONE', JSON.stringify({
     tracksFailed: trackFails.length,
     coversFailed: coverFails.length,
     lyricsFailed: lyricFails.length,
+    trackCoversFailed: trackCoverFails.length,
     dupes: dupes.length,
     elapsedSec: report.elapsedSec
   }));

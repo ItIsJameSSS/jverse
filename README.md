@@ -26,7 +26,7 @@
 <p align="center">
   <img alt="треков" src="https://img.shields.io/badge/треков-4669-7C3AED?style=flat-square">
   <img alt="хранилищ" src="https://img.shields.io/badge/хранилищ-32-5B21B6?style=flat-square">
-  <img alt="обложек" src="https://img.shields.io/badge/обложек-316-8B5CF6?style=flat-square">
+  <img alt="обложек" src="https://img.shields.io/badge/обложек-380-8B5CF6?style=flat-square">
   <img alt="текстов" src="https://img.shields.io/badge/текстов-1470-A78BFA?style=flat-square">
   <img alt="аудит" src="https://img.shields.io/github/actions/workflow/status/ItIsJameSSS/jverse/audit.yml?label=аудит_базы&style=flat-square">
 </p>
@@ -75,7 +75,7 @@ jverse/
 └── assets/        # логотип и прочие ассеты
 ```
 
-Аудиофайлы разложены по 32 репозиториям-хранилищам `jverse-01`…`jverse-32`
+Аудиофайлы разложены по 32 репозиториям-хранилищам `jverse-01`…`jverse-31` + основной `jverse`
 (имя файла = числовой ID трека) — так удобнее обходить лимит размера репозитория GitHub.
 
 ## Контрольная сумма APK
