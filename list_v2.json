@@ -9864,37 +9864,7 @@
           "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/41831097.jpg",
           "releaseDate": "2019-07-10T00:00:00+03:00",
           "title": "Kaidan",
-          "volumes": [
-            [
-              {
-                "id": "150838971"
-              },
-              {
-                "id": "150838965"
-              },
-              {
-                "id": "150838961"
-              },
-              {
-                "id": "150838969"
-              },
-              {
-                "id": "150838967"
-              },
-              {
-                "id": "150838976"
-              },
-              {
-                "id": "150838970"
-              },
-              {
-                "id": "150838966"
-              },
-              {
-                "id": "150838963"
-              }
-            ]
-          ]
+          "volumes": []
         },
         "41940329": {
           "__fckCensor": {
@@ -9910,41 +9880,7 @@
           "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/41940329.jpg",
           "releaseDate": "2020-04-10T00:00:00+03:00",
           "title": "Жилы",
-          "volumes": [
-            [
-              {
-                "id": "151055432"
-              },
-              {
-                "id": "151055388"
-              },
-              {
-                "id": "151055445"
-              },
-              {
-                "id": "151055422"
-              }
-            ],
-            [
-              {
-                "id": "151055418"
-              },
-              {
-                "id": "151055441"
-              },
-              {
-                "id": "151055383"
-              },
-              {
-                "id": "151055386"
-              }
-            ],
-            [
-              {
-                "id": "151055438"
-              }
-            ]
-          ]
+          "volumes": []
         },
         "42206349": {
           "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/42206349.jpg",
@@ -54586,17 +54522,6 @@
           ],
           "__fckCensor": {}
         },
-        "144713884": {
-          "__fckCensor": {
-            "insertionIndex": 50
-          },
-          "artists": [
-            {
-              "name": "999999999"
-            }
-          ],
-          "title": "imya2"
-        },
         "144761492": {
           "title": "ИНТЕРНЫ",
           "artists": [
@@ -57838,114 +57763,6 @@
           ],
           "__fckCensor": {}
         },
-        "150838961": {
-          "title": "Первый",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "150838963": {
-          "title": "Заканчивают воздух",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "150838965": {
-          "title": "Бальный танец",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "150838966": {
-          "title": "Белая лошадь",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "150838967": {
-          "title": "Я иду изящно",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "150838969": {
-          "title": "Коренные жители",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "150838970": {
-          "title": "Не смотри на меня",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "150838971": {
-          "title": "Озоновый слой",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "150838976": {
-          "title": "Яма",
-          "artists": [
-            {
-              "name": "ZOVetik"
-            },
-            {
-              "name": "Nemichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
         "150853436": {
           "title": "WASSUP",
           "artists": [
@@ -57987,114 +57804,6 @@
           "artists": [
             {
               "name": "dekma"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055383": {
-          "title": "Бандит",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055386": {
-          "title": "Трибунал",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055388": {
-          "title": "Кайф",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055418": {
-          "title": "Красаня чешуя",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055422": {
-          "title": "Криминал",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055432": {
-          "title": "Минута, две секунды",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055438": {
-          "title": "Ретурн ми",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055441": {
-          "title": "Синие глаза",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
-            }
-          ],
-          "__fckCensor": {}
-        },
-        "151055445": {
-          "title": "Споккойно",
-          "artists": [
-            {
-              "name": "KOTAKBASS808"
-            },
-            {
-              "name": "nomichieff"
             }
           ],
           "__fckCensor": {}
