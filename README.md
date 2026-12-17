@@ -87,19 +87,19 @@ jverse/
 
 | Файл | SHA-256 |
 |---|---|
-| `JVerse-1.0.0.apk` | `6BF7C6B09361DF519EA22114EB2B7E155CD7DCDFC7599705BA0DE371CACE7680` |
+| `JVerse-1.1.0.apk` | `6BF7C6B09361DF519EA22114EB2B7E155CD7DCDFC7599705BA0DE371CACE7680` |
 
 <details>
 <summary>Как проверить</summary>
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\JVerse-1.0.0.apk -Algorithm SHA256
+Get-FileHash .\JVerse-1.1.0.apk -Algorithm SHA256
 ```
 
 **Linux / macOS:**
 ```bash
-sha256sum JVerse-1.0.0.apk
+sha256sum JVerse-1.1.0.apk
 ```
 </details>
 
