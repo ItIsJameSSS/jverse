@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img alt="tracks" src="https://img.shields.io/badge/tracks-4752-7C3AED?style=flat-square">
+  <img alt="tracks" src="https://img.shields.io/badge/tracks-4751-7C3AED?style=flat-square">
   <img alt="storages" src="https://img.shields.io/badge/storages-32-5B21B6?style=flat-square">
   <img alt="covers" src="https://img.shields.io/badge/covers-382-8B5CF6?style=flat-square">
   <img alt="lyrics" src="https://img.shields.io/badge/lyrics-1470-A78BFA?style=flat-square">
