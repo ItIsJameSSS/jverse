@@ -24,9 +24,9 @@
 </p>
 
 <p align="center">
-  <img alt="треков" src="https://img.shields.io/badge/треков-4669-7C3AED?style=flat-square">
+  <img alt="треков" src="https://img.shields.io/badge/треков-4671-7C3AED?style=flat-square">
   <img alt="хранилищ" src="https://img.shields.io/badge/хранилищ-32-5B21B6?style=flat-square">
-  <img alt="обложек" src="https://img.shields.io/badge/обложек-380-8B5CF6?style=flat-square">
+  <img alt="обложек" src="https://img.shields.io/badge/обложек-382-8B5CF6?style=flat-square">
   <img alt="текстов" src="https://img.shields.io/badge/текстов-1470-A78BFA?style=flat-square">
   <img alt="аудит" src="https://img.shields.io/github/actions/workflow/status/ItIsJameSSS/jverse/audit.yml?label=аудит_базы&style=flat-square">
 </p>
