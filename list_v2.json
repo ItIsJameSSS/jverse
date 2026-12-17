@@ -5794,6 +5794,24 @@
           ],
           "releaseDate": "2023-08-08T00:00:00+03:00"
         },
+        "26912413": {
+          "artists": [
+            {
+              "id": 4784753,
+              "name": "Цинк Уродов"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/26912413.jpg",
+          "releaseDate": "2023-08-11T00:00:00+03:00",
+          "title": "Нежная",
+          "volumes": [
+            [
+              {
+                "id": "116282135"
+              }
+            ]
+          ]
+        },
         "26996428": {
           "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/26996428.jpg",
           "volumes": [
@@ -8483,6 +8501,24 @@
             }
           ],
           "releaseDate": "2025-06-20T00:00:00+03:00"
+        },
+        "37149014": {
+          "artists": [
+            {
+              "id": 3185166,
+              "name": "Элджей"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/37149014.jpg",
+          "releaseDate": "2017-06-29T00:00:00+03:00",
+          "title": "Бошки Дымятся",
+          "volumes": [
+            [
+              {
+                "id": "108484223"
+              }
+            ]
+          ]
         },
         "37423753": {
           "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/37423753.jpg",
@@ -38806,6 +38842,16 @@
           ],
           "__fckCensor": {}
         },
+        "108484223": {
+          "__fckCensor": {},
+          "title": "Нелегал",
+          "artists": [
+            {
+              "id": 3185166,
+              "name": "Элджей"
+            }
+          ]
+        },
         "108484225": {
           "title": "Дистанция",
           "artists": [
@@ -42680,6 +42726,16 @@
             }
           ],
           "__fckCensor": {}
+        },
+        "116282135": {
+          "__fckCensor": {},
+          "title": "Нежная",
+          "artists": [
+            {
+              "id": 4784753,
+              "name": "Цинк Уродов"
+            }
+          ]
         },
         "116348491": {
           "__fckCensor": {
@@ -66722,6 +66778,11 @@
               "durationMs": 220160,
               "id": 600000001000145,
               "v": 1795866134
+            },
+            {
+              "durationMs": 168350,
+              "id": 108484223,
+              "v": 1797528967
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/ItIsJameSSS/jverse-12/refs/heads/main/tracks/%%"
@@ -74405,7 +74466,12 @@
             123273306,
             123273308,
             123273313,
-            123273314
+            123273314,
+            {
+              "durationMs": 157140,
+              "id": 116282135,
+              "v": 1797528967
+            }
           ],
           "urlTemplate": "raw.githubusercontent.com/ItIsJameSSS/jverse-23/refs/heads/main/tracks/%%"
         },
