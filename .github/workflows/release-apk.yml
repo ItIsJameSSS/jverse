@@ -1,0 +1,93 @@
+name: release-apk
+
+# Создаёт GitHub Release с APK.
+#
+# Запуск:
+#   1) Автоматически — при пуше тега вида v* (git tag v1.1.0 && git push --tags)
+#   2) Вручную — кнопка "Run workflow" (workflow_dispatch), можно указать tag и версию.
+#
+# Требуется секрет репозитория:
+#   APK_URL — прямая ссылка на готовый APK (например, временная ссылка на файлообменник
+#             или raw-ссылка). APK собирается локально через LSPatch (см. INSTALL.md),
+#             т.к. в CI нет исходников модуля и оригинального APK Яндекс Музыки.
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Версия (например 1.1.0)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Determine version
+        id: ver
+        run: |
+          if [ -n "${{ github.event.inputs.version }}" ]; then
+            VER="${{ github.event.inputs.version }}"
+          elif [ -n "${{ github.ref_name }}" ] && [ "${{ github.ref_name }}" != "" ]; then
+            VER="${GITHUB_REF_NAME#v}"
+          else
+            VER="1.0.0"
+          fi
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          echo "apk=JVerse-${VER}.apk" >> "$GITHUB_OUTPUT"
+
+      - name: Check secret
+        if: env.APK_URL == ''
+        env:
+          APK_URL: ${{ secrets.APK_URL }}
+        run: |
+          echo "::error::Секрет APK_URL не задан. Добавь его в Settings → Secrets and variables → Actions."
+          exit 1
+
+      - name: Download APK
+        env:
+          APK_URL: ${{ secrets.APK_URL }}
+        run: |
+          curl -sSL -o "${{ steps.ver.outputs.apk }}" "$APK_URL"
+          ls -lh "${{ steps.ver.outputs.apk }}"
+
+      - name: Compute SHA-256
+        id: sha
+        run: |
+          SHA=$(sha256sum "${{ steps.ver.outputs.apk }}" | cut -d' ' -f1 | tr 'a-f' 'A-F')
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+          echo "SHA-256: $SHA"
+
+      - name: Create release and upload APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.ver.outputs.version }}
+          name: JVerse ${{ steps.ver.outputs.version }}
+          body: |
+            ## JVerse ${{ steps.ver.outputs.version }}
+
+            Независимая база замен треков для Яндекс Музыки.
+
+            **SHA-256:** `${{ steps.sha.outputs.sha }}`
+
+            ### Установка
+            1. Скачай `${{ steps.ver.outputs.apk }}` и установи (разреши установку из неизвестных источников).
+            2. Открой JVerse → «Обработать» → встрой модуль в Яндекс Музыку.
+            3. База замен скачивается автоматически при запуске Яндекс Музыки.
+
+            Проверка целостности:
+            ```
+            sha256sum ${{ steps.ver.outputs.apk }}
+            ```
+          files: ${{ steps.ver.outputs.apk }}
+          draft: false
+          prerelease: false

@@ -21,6 +21,9 @@
   <a href="CHANGELOG.md">
     <img alt="Что нового" src="https://img.shields.io/badge/что_нового-0EA5E9?style=flat-square">
   </a>
+  <a href="README.en.md">
+    <img alt="English" src="https://img.shields.io/badge/English-6B7280?style=flat-square">
+  </a>
 </p>
 
 <p align="center">
