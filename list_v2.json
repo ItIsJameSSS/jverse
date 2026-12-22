@@ -11925,6 +11925,7 @@
         "5330511": {
           "__fckCensor": {
             "popular": [
+              "600000001000355",
               "600000001000087",
               "600000001000047",
               "600000001000046",
@@ -63617,6 +63618,19 @@
             }
           ],
           "__fckCensor": {}
+        },
+        "600000001000355": {
+          "title": "Лиза",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000355.lrc"
+          },
+          "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/600000001000355.jpg"
         }
       },
       "tracksStorages": [
@@ -68946,6 +68960,10 @@
               "durationMs": 345704,
               "id": 600000001000168,
               "v": 1795913833
+            },
+            {
+              "id": 600000001000355,
+              "durationMs": 180361
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/ItIsJameSSS/jverse-14/refs/heads/main/tracks/%%"
