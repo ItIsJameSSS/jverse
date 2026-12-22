@@ -11911,6 +11911,63 @@
               }
             ]
           ]
+        },
+        "2000000030": {
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/2000000030.png",
+          "releaseDate": "2017-04-08T00:00:00+03:00",
+          "title": "Hate Love",
+          "volumes": [
+            [
+              {
+                "id": "600000001000040"
+              },
+              {
+                "id": "600000001000355"
+              },
+              {
+                "id": "600000001000041"
+              },
+              {
+                "id": "600000001000042"
+              },
+              {
+                "id": "600000001000043"
+              },
+              {
+                "id": "600000001000044"
+              },
+              {
+                "id": "600000001000146"
+              },
+              {
+                "id": "600000001000166"
+              },
+              {
+                "id": "600000001000177"
+              },
+              {
+                "id": "600000001000208"
+              },
+              {
+                "id": "600000001000161"
+              },
+              {
+                "id": "600000001000162"
+              },
+              {
+                "id": "600000001000163"
+              },
+              {
+                "id": "600000001000164"
+              }
+            ]
+          ]
         }
       },
       "artists": {
@@ -12248,6 +12305,10 @@
             {
               "releaseId": "2000000012",
               "index": 7
+            },
+            {
+              "releaseId": "2000000030",
+              "index": 8
             }
           ]
         },
@@ -63885,6 +63946,114 @@
             "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000355.lrc"
           },
           "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/600000001000355.jpg"
+        },
+        "600000001000040": {
+          "title": "Твоя тёплая постель",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000040.lrc"
+          }
+        },
+        "600000001000041": {
+          "title": "Десять пенсий",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000041.lrc"
+          }
+        },
+        "600000001000042": {
+          "title": "Золото на моей шее",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000042.lrc"
+          }
+        },
+        "600000001000043": {
+          "title": "Фестиваль красок",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000043.lrc"
+          }
+        },
+        "600000001000044": {
+          "title": "Дружбы не бывает",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000044.lrc"
+          }
+        },
+        "600000001000146": {
+          "title": "Два замка",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000146.lrc"
+          }
+        },
+        "600000001000166": {
+          "title": "Я нормальный",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000166.lrc"
+          }
+        },
+        "600000001000177": {
+          "title": "Даёт",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000177.lrc"
+          }
+        },
+        "600000001000208": {
+          "title": "Вместо мозга вода",
+          "artists": [
+            {
+              "id": 5330511,
+              "name": "FACE"
+            }
+          ],
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000208.lrc"
+          }
         }
       },
       "tracksStorages": [
@@ -69218,6 +69387,42 @@
             {
               "id": 600000001000355,
               "durationMs": 180361
+            },
+            {
+              "id": 600000001000040,
+              "durationMs": 80530
+            },
+            {
+              "id": 600000001000041,
+              "durationMs": 130650
+            },
+            {
+              "id": 600000001000042,
+              "durationMs": 192230
+            },
+            {
+              "id": 600000001000043,
+              "durationMs": 97040
+            },
+            {
+              "id": 600000001000044,
+              "durationMs": 159010
+            },
+            {
+              "id": 600000001000146,
+              "durationMs": 116170
+            },
+            {
+              "id": 600000001000166,
+              "durationMs": 136870
+            },
+            {
+              "id": 600000001000177,
+              "durationMs": 105960
+            },
+            {
+              "id": 600000001000208,
+              "durationMs": 89140
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/ItIsJameSSS/jverse-14/refs/heads/main/tracks/%%"
