@@ -26191,6 +26191,16 @@
           ],
           "__fckCensor": {}
         },
+        "58360955": {
+          "title": "после школы лягу в гроб",
+          "artists": [
+            {
+              "id": 6373919,
+              "name": "плм"
+            }
+          ],
+          "__fckCensor": {}
+        },
         "58436132": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/58436132.lrc?v=1796668385"
@@ -30166,6 +30176,16 @@
           "artists": [
             {
               "name": "GAYAZOV$ BROTHER$"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "70747438": {
+          "title": "Аргентум",
+          "artists": [
+            {
+              "id": 6373919,
+              "name": "плм"
             }
           ],
           "__fckCensor": {}
@@ -44100,6 +44120,16 @@
           ],
           "__fckCensor": {}
         },
+        "117726868": {
+          "title": "чел замолчи пж",
+          "artists": [
+            {
+              "id": 6373919,
+              "name": "плм"
+            }
+          ],
+          "__fckCensor": {}
+        },
         "117786973": {
           "title": "Не вернуть",
           "artists": [
@@ -46359,6 +46389,20 @@
               "name": "Hood Rich Luka"
             },
             {
+              "name": "Baby Melo"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "121991193": {
+          "title": "West Georgia",
+          "artists": [
+            {
+              "id": 13975580,
+              "name": "Hood Rich Luka"
+            },
+            {
+              "id": 17528482,
               "name": "Baby Melo"
             }
           ],
@@ -70753,6 +70797,16 @@
               "id": "133121531",
               "durationMs": 243780,
               "v": 1797536495
+            },
+            {
+              "id": "117726868",
+              "durationMs": 140353,
+              "v": 1797965421
+            },
+            {
+              "id": "70747438",
+              "durationMs": 138821,
+              "v": 1797965421
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/ItIsJameSSS/jverse-16/refs/heads/main/tracks/%%"
@@ -77246,6 +77300,16 @@
               "id": "117433370",
               "durationMs": 136157,
               "v": 1797536495
+            },
+            {
+              "id": "58360955",
+              "durationMs": 138426,
+              "v": 1797965421
+            },
+            {
+              "id": "121991193",
+              "durationMs": 154008,
+              "v": 1797965421
             }
           ]
         },
