@@ -11988,6 +11988,94 @@
               }
             ]
           ]
+        },
+        "2000000032": {
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/2000000032.jpg",
+          "releaseDate": "2026-12-09T00:00:00+03:00",
+          "title": "THE APOCRYPHA",
+          "volumes": [
+            [
+              {
+                "id": "600000001000357"
+              },
+              {
+                "id": "600000001000358"
+              },
+              {
+                "id": "600000001000359"
+              },
+              {
+                "id": "600000001000360"
+              },
+              {
+                "id": "600000001000361"
+              },
+              {
+                "id": "600000001000362"
+              },
+              {
+                "id": "600000001000363"
+              },
+              {
+                "id": "600000001000364"
+              },
+              {
+                "id": "600000001000365"
+              },
+              {
+                "id": "600000001000366"
+              }
+            ]
+          ]
+        },
+        "2000000033": {
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/2000000033.jpg",
+          "releaseDate": "2026-08-06T00:00:00+03:00",
+          "title": "REVELATION OF FORBIDDEN KNOWLEDGE",
+          "volumes": [
+            [
+              {
+                "id": "600000001000367"
+              },
+              {
+                "id": "600000001000368"
+              },
+              {
+                "id": "600000001000369"
+              },
+              {
+                "id": "600000001000370"
+              },
+              {
+                "id": "600000001000371"
+              },
+              {
+                "id": "600000001000372"
+              },
+              {
+                "id": "600000001000373"
+              },
+              {
+                "id": "600000001000374"
+              },
+              {
+                "id": "600000001000375"
+              },
+              {
+                "id": "600000001000376"
+              }
+            ]
+          ]
         }
       },
       "artists": {
@@ -64130,6 +64218,186 @@
             }
           ],
           "__fckCensor": {}
+        },
+        "600000001000357": {
+          "title": "KILL FOR YOU",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000358": {
+          "title": "BODY DROP",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000359": {
+          "title": "SAVE ME FROM MYSELF",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000360": {
+          "title": "I SWEAR TO GOD",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000361": {
+          "title": "DON'T CRY",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000362": {
+          "title": "HEAD OF THE SNAKE",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000363": {
+          "title": "GRIND NEVER STOPS",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000364": {
+          "title": "R.I.P. MAC DRE",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000365": {
+          "title": "EVERYTHING I DO",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000366": {
+          "title": "YOU A BITCH!",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000367": {
+          "title": "WOP WOP",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000368": {
+          "title": "GANG SHIT SWAG",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000369": {
+          "title": "SATANIC POSSESSION PT.1",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000370": {
+          "title": "SATANIC POSSESSION PT.2",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000371": {
+          "title": "MAKIN' STANG",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000372": {
+          "title": "THE GIFT OF PAIN",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000373": {
+          "title": "CAN'T TAKE THAT AWAY FROM ME",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000374": {
+          "title": "SUFFA",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000375": {
+          "title": "FORGIVE ME",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
+        },
+        "600000001000376": {
+          "title": "HOME TO ME",
+          "artists": [
+            {
+              "name": "GODHANDUSA"
+            }
+          ],
+          "__fckCensor": {}
         }
       },
       "tracksStorages": [
@@ -77355,6 +77623,106 @@
               "id": "600000001000356",
               "durationMs": 173304,
               "v": 1798314379
+            },
+            {
+              "id": "600000001000357",
+              "durationMs": 163505,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000358",
+              "durationMs": 245760,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000359",
+              "durationMs": 177189,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000360",
+              "durationMs": 213379,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000361",
+              "durationMs": 209501,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000362",
+              "durationMs": 184156,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000363",
+              "durationMs": 228379,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000364",
+              "durationMs": 267776,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000365",
+              "durationMs": 230846,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000366",
+              "durationMs": 185425,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000367",
+              "durationMs": 97223,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000368",
+              "durationMs": 210046,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000369",
+              "durationMs": 111386,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000370",
+              "durationMs": 108778,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000371",
+              "durationMs": 187080,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000372",
+              "durationMs": 174268,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000373",
+              "durationMs": 151306,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000374",
+              "durationMs": 228046,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000375",
+              "durationMs": 205128,
+              "v": 1798322890
+            },
+            {
+              "id": "600000001000376",
+              "durationMs": 208736,
+              "v": 1798322890
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/tracks/%%"
