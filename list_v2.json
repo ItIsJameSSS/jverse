@@ -11968,6 +11968,26 @@
               }
             ]
           ]
+        },
+        "2000000031": {
+          "artists": [
+            {
+              "name": "Big Baby Tape"
+            },
+            {
+              "name": "kizaru"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/covers/2000000031.jpg",
+          "releaseDate": "2026-12-24T00:00:00+03:00",
+          "title": "Windows",
+          "volumes": [
+            [
+              {
+                "id": "600000001000356"
+              }
+            ]
+          ]
         }
       },
       "artists": {
@@ -64098,6 +64118,18 @@
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/lyrics/600000001000208.lrc"
           }
+        },
+        "600000001000356": {
+          "title": "Windows",
+          "artists": [
+            {
+              "name": "Big Baby Tape"
+            },
+            {
+              "name": "kizaru"
+            }
+          ],
+          "__fckCensor": {}
         }
       },
       "tracksStorages": [
@@ -77318,6 +77350,11 @@
             {
               "durationMs": 232131,
               "id": 600000001000329
+            },
+            {
+              "id": "600000001000356",
+              "durationMs": 173304,
+              "v": 1798314379
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/ItIsJameSSS/jverse/refs/heads/main/tracks/%%"
